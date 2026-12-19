@@ -59,8 +59,6 @@ $GalleryMapping = @{
     "Comic Con Wales - 2022 08 Aug" = "202208-comic-con-wales"
     "MCM Comic Con London - 2022 05 May" = "202205-mcm_london"
     "COSXPO - 2022 04 Apr" = "cosxpo2022"
-    "Gothams Candy" = "20211218_gothams-candy"
-    "Kelly Venn" = "20210904_kelly-venn"
     "Destination Star Trek Birmingham 2019" = "20191025_dst"
     "EGX - 2019" = "20191019_egx"
     "Dragondaze - 2019" = "20191005_dragondaze"
@@ -68,10 +66,10 @@ $GalleryMapping = @{
     "Cardiff Internation Tattoo Convention - 2019 07 Jul" = "citc2019"
     "As December Falls @ FUEL ROCK CLUB - 2019.06.21" = "20190621_Fuel-adf"
     "MCM Comic Con London - 2019 05 May" = "201905_mcm-london"
-    "Geekedfest - 2019 05 May" = "20190519_geekfest"
+    "Geekedfest - 2019 05 May" = "201905_geekedfest"
     "Insomina Gaming Festival - I64" = "igfestuki64"
     "COSXPO - 2019 04 Apr" = "cosxpo2019"
-    "MCM Comic Con Birmingham - 2019 03 Mar" = "201903_mcmbrum"
+    "MCM Comic Con Birmingham - 2019 03 Mar" = "201903_mcm-birmingham"
     "Film & Comic Con Cardiff - 2019 03 Mar" = "201903_cfcc"
    
 

@@ -71,6 +71,18 @@ $GalleryMapping = @{
     "COSXPO - 2019 04 Apr" = "cosxpo2019"
     "MCM Comic Con Birmingham - 2019 03 Mar" = "201903_mcm-birmingham"
     "Film & Comic Con Cardiff - 2019 03 Mar" = "201903_cfcc"
+    "Skybot Geekmas Time Meet Up" = "20181215_skybot_xmas"
+    "Optimus 4 - 2018 10 Oct"= "201810_optimus4"
+    "MCM Comic Con London - 2018 10 Oct" = "201810_mcm-london"
+    "Dragondaze - 2018" = "201810_dragondaze"
+    "Film & Comic Con Cardiff - 2018 09 Sep" = "201809_cfcc"
+    "RTX London 2018" = "201809_rtx"
+    "ETMM @ FUEL ROCK CLUB - 2018.08.19" = "etmm"
+    "Cardiff Internation Tattoo Convention - 2018 07 Jul" = "citc2018"
+    "MCM Comic Con London - 2018 05 May" = "201805_mcm-london"
+    "Film & Comic Con Cardiff - 2018 05 May" = "201805_cfcc"
+    "Optimus 3 - 2018 04 Apr" = "201804_optimus3"
+    "COSXPO - 2018 04 Apr" = "cosxpo2018"
    
 
 
